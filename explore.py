@@ -9,7 +9,7 @@ it at the rate compared to a function. Coding with pandas allows for a cleaner a
 # explore.py
 # Exercise 1
 print("--- Exercise 1 ---")
-import pandas as pd 
+import pandas as pd
 df = pd.read_csv('data/retail_sales.csv')
 print(df.head())
 print(df.shape)
@@ -41,14 +41,16 @@ print(df['per_unit'].mean())
 #Exercise 6
 print("--- Exercise 6 ---")
 print(df['region'].unique())
-print9(df['region'].value_counts())
+print(df['region'].value_counts())
 
 #Exercise 7
 print("--- Exercise 7 ---")
-sales_subset = sales[['region', 'product', 'revenue']
-print(sales_subset.shape())]
+sales_subset = df[['region', 'product', 'revenue']]
+print(sales_subset.shape)
 
 #Exercise 8
 print("--- Exercise 8 ---")
 df.to_csv('data/explored.csv', index=False)
+print("\nSaved to data/explored.csv")
+
 
